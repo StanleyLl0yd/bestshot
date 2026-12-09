@@ -2,6 +2,8 @@
 
 Two independent, native offline photo-series selectors in one repository.
 
+[Official project page](https://stanleyll0yd.github.io/en/apps/bestshot/)
+
 - macOS 14+ (Apple Silicon arm64): Swift 6, SwiftUI, Apple Vision, CoreGraphics.
 - Android 10+ (API 29): Kotlin, Compose Material 3, bundled ML Kit Face Detection.
 - Choose 2-30 similar photos; rank, compare, and export unmodified copies.
